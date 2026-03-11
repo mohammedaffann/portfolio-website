@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Character Count</h2>
+<textarea oninput="countChars(this.value)"></textarea>
+<p id="count"></p>
+
+<script>
+function countChars(text) {
+    document.getElementById("count").innerText =
+        "Characters: " + text.length;
+}
+</script>
+</body>
+</html>
